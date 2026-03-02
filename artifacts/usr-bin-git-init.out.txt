@@ -1,0 +1,2 @@
+>> /usr/bin/git init
+Initialized empty Git repository in /home/deployer/.openclaw/workspace-bounty/audits/github.com-octocat-Hello-World-20260302-130833/.git/

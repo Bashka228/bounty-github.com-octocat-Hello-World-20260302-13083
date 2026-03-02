@@ -1,0 +1,8 @@
+>> /usr/bin/ls -la /home/deployer/.openclaw/workspace-bounty/audits/github.com-octocat-Hello-World-20260302-130833
+total 24
+drwxrwxr-x  4 deployer deployer 4096 Mar  2 13:08 .
+drwxrwxr-x 12 deployer deployer 4096 Mar  2 13:08 ..
+drwxrwxr-x  2 deployer deployer 4096 Mar  2 13:08 artifacts
+-rw-rw-r--  1 deployer deployer  500 Mar  2 13:08 commands.log
+-rw-rw-r--  1 deployer deployer  683 Mar  2 13:08 REPORT.md
+drwxrwxr-x  3 deployer deployer 4096 Mar  2 13:08 target

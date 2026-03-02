@@ -1,0 +1,1 @@
+>> /usr/bin/grep -RInF --line-number --color=never --exclude-dir=.git -e tx.origin -e delegatecall -e call{value: -e selfdestruct -e ecrecover -e permit( -e signature -e reentr -e unchecked -e upgrade -e initialize .
